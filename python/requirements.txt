@@ -1,0 +1,6 @@
+opencv-python
+dlib
+face-recognition
+face-recognition-models
+pyserial
+setuptools<81

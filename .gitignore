@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Personal reference images
+ozlem.jpg
+
+# STM32 build files
+Debug/
+Release/
+*.elf
+*.o
+*.d
+*.map
+*.hex
+*.bin
+*.list
+
+# STM32CubeIDE workspace
+.metadata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
