@@ -1,2 +1,6 @@
-**/Drivers/** linguist-vendored=true
-*.py linguist-detectable=true
+# Exclude STM32 vendor libraries
+stm32/Drivers/** linguist-vendored=true
+
+# Detect Python source files
+python/** linguist-vendored=false
+python/*.py linguist-detectable=true linguist-language=Python
